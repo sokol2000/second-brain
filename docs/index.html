@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Second Brain — Task manager minimale per macOS</title>
+  <meta name="description" content="Task manager locale e minimale per macOS. Cartelle, priorità, sotto-task, menu bar quick capture. Niente cloud, niente account." />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#191919" media="(prefers-color-scheme: dark)" />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Second Brain" />
+  <meta property="og:description" content="Task manager minimale per macOS. 100% locale." />
+  <meta property="og:image" content="assets/icon.png" />
+  <meta property="og:type" content="website" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <script>
+    // ============================================================
+    //  CONFIGURAZIONE
+    //  Aggiorna GITHUB_REPO con il tuo "username/repo" per il link al codice.
+    //  Il DMG è servito direttamente da questa stessa pagina (~300 KB).
+    // ============================================================
+    const GITHUB_REPO = 'YOUR-USERNAME/second-brain';
+    const DMG_FILENAME = 'Second-Brain.dmg';
+  </script>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <img class="hero-icon" src="assets/icon.png" alt="" width="160" height="160" />
+      <h1>Second Brain</h1>
+      <p class="tagline">Task manager minimale per macOS.<br />100% locale. Niente cloud, niente account.</p>
+
+      <a class="download" id="downloadBtn" href="#">
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10 3v10" />
+          <path d="M5 9l5 5 5-5" />
+          <path d="M3.5 17h13" />
+        </svg>
+        <span>Scarica per macOS</span>
+      </a>
+
+      <p class="meta">
+        Universal Binary · Apple Silicon + Intel · macOS 12+ · ~300&nbsp;KB
+      </p>
+    </section>
+
+    <footer>
+      <p>
+        Made with care · Open source ·
+        <a id="repoLink" href="#" target="_blank" rel="noopener">Sorgente su GitHub</a>
+      </p>
+      <p class="small">macOS only. Pensata per chi vuole un task manager senza cloud, senza account, senza distrazioni.</p>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('downloadBtn').href  = DMG_FILENAME;
+    document.getElementById('repoLink').href     = `https://github.com/${GITHUB_REPO}`;
+  </script>
+</body>
+</html>

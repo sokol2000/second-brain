@@ -1,0 +1,17 @@
+.DS_Store
+*.swp
+*~
+
+# Build artifacts
+app-swift/SecondBrain
+app-swift/SecondBrain-*
+app-swift/Second\ Brain.app/
+app-swift/Second\ Brain.dmg
+menubar/SecondBrainMenu
+menubar/Second\ Brain\ Menu.app/
+
+# Quarantine flags
+.com.apple.*
+
+# Pake legacy
+build/
